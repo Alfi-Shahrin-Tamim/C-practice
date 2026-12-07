@@ -19,9 +19,7 @@ int partition(int arr[], int left, int right){
 
 void quickSort(int arr[], int left, int right){
     if(left >= right) return;
-
     int partitionIndex = partition(arr, left, right);
-
     quickSort(arr, left, partitionIndex - 1);
     quickSort(arr, partitionIndex + 1, right);
 }
